@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <radialGradient id="bgGlowM" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#2D1B54" />
+      <stop offset="100%" stop-color="#0B0A10" />
+    </radialGradient>
+    <linearGradient id="goldGradM" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5DC9F" />
+      <stop offset="100%" stop-color="#D4A44E" />
+    </linearGradient>
+    <linearGradient id="purpleGradM" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A78BFA" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for maskable icons -->
+  <rect width="512" height="512" fill="url(#bgGlowM)" />
+  <!-- Safe-zone centered emblem (~68% of canvas width, >15% margin on all sides) -->
+  <rect x="96" y="96" width="320" height="320" rx="68" fill="#14111F" stroke="url(#goldGradM)" stroke-width="14" />
+  <rect x="154" y="168" width="30" height="176" rx="15" fill="url(#purpleGradM)" />
+  <path d="M218 176L360 256L218 336V176Z" fill="url(#goldGradM)" />
+</svg>

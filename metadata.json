@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix PITA MV STUDIO",
+  "description": "Studio dựng video âm nhạc (MV) tự động bằng AI với phân tích bài hát, tạo kịch bản cảnh quay, đồng bộ phụ đề \u0026 Karaoke và xuất video MP4 H.264 thực tế bằng FFmpeg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
